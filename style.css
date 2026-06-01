@@ -1,0 +1,240 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:wght@400;500;600&display=swap');
+
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+    --muted: #7a7569;
+    --accent: #2c5f2e;
+    --accent-light: #e8f4e8;
+    --fail: #8b2020;
+    --fail-light: #fce8e8;
+  
+}
+
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background-color: white;
+    color: rgb(59, 70, 34);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 40px 16px 80px;
+}
+
+.wrapper {
+    width: 100%;
+    max-width: 540px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* Header */
+.header {
+    text-align: center;
+    padding: 32px 0 8px;
+}
+
+
+
+h1 {
+    font-family: 'DM Serif Display', serif;
+    font-size: 2.2rem;
+    letter-spacing: -0.5px;
+    color: rgb(59, 70, 34);
+
+    margin-bottom: 6px;
+}
+
+.subtitle {
+    color: var(--muted);
+    font-size: 0.95rem;
+}
+
+/* Form card */
+.form { 
+    border-radius: 3px;
+    padding: 28px;
+    box-shadow: 10px 10px 20px rgba(0, 0, 0, 0.05);
+}
+
+.fields {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    margin-bottom: 22px;
+}
+
+.field {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+label {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--muted);
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+}
+
+input {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 1rem;
+    padding: 12px 14px;
+    border: 1.5px solid rgb(59, 70, 34);
+    border-radius: 8px;
+    background: var(--bg);
+    color: var(--text);
+    transition: border-color 0.2s;
+}
+
+input::placeholder {
+    color: #bbb5aa;
+}
+
+input:focus {
+    border-color: var(--accent);
+    box-shadow: 0 0 0 3px rgba(44, 95, 46, 0.12);
+}
+
+.submit-btn {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 1rem;
+    font-weight: 600;
+    width: 100%;
+    padding: 13px;
+    background-color: var(--accent);
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.2s, transform 0.1s;
+    letter-spacing: 0.02em;
+}
+
+.submit-btn:hover {
+    background-color: #244e26;
+}
+
+.submit-btn:active {
+    transform: scale(0.98);
+}
+
+/* Result area */
+.result-area {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 28px;
+    text-align: center;
+    box-shadow: var(--shadow);
+    animation: fadeSlideIn 0.35s ease;
+}
+
+.result-area.pass {
+    border-color: var(--accent);
+    background: var(--accent-light);
+}
+
+.result-area.fail {
+    border-color: var(--fail);
+    background: var(--fail-light);
+}
+
+.result-icon {
+    font-size: 2.4rem;
+    margin-bottom: 10px;
+}
+
+.result-text {
+    font-family: 'DM Serif Display', serif;
+    font-size: 1.8rem;
+    margin-bottom: 6px;
+}
+
+.result-area.pass .result-text {
+    color: var(--accent);
+}
+
+.result-area.fail .result-text {
+    color: var(--fail);
+}
+
+.result-grade {
+    font-size: 0.9rem;
+    color: var(--muted);
+    font-weight: 500;
+}
+
+/* Student list */
+.list-section {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 24px 28px;
+    box-shadow: var(--shadow);
+    animation: fadeSlideIn 0.35s ease;
+}
+
+.list-title {
+    font-family: 'DM Serif Display', serif;
+    font-size: 1.2rem;
+    margin-bottom: 16px;
+    color: var(--text);
+}
+
+.student-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.student-list li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 11px 14px;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    background: var(--bg);
+    border: 1px solid var(--border);
+    animation: fadeSlideIn 0.25s ease;
+}
+
+.student-list li .name {
+    font-weight: 500;
+}
+
+.student-list li .badge {
+    font-size: 0.78rem;
+    font-weight: 600;
+    padding: 3px 10px;
+    border-radius: 20px;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.badge.pass {
+    background: var(--accent-light);
+    color: var(--accent);
+}
+
+.badge.fail {
+    background: var(--fail-light);
+    color: var(--fail);
+}
+
+.student-list li .mark {
+    font-size: 0.85rem;
+    color: var(--muted);
+}
+

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>student marks</title>
+</head>
+<body>
+    <div class="wrapper">
+        <header class="header">
+            <h1>Marks Checker</h1>
+            <p class="subtitle">Enter a student's name and mark to see their result</p>
+        </header>
+ 
+
+        <div class="form">
+            <div class="fields">
+                <div class="field">
+                    <label for="student-name">Student Name</label>
+                    <input type="text" id="student-name" placeholder="Tom Smith">
+                </div>
+
+                <div class="field">
+                    <label for="student-mark">Student Mark</label>
+                    <input type="number" id="student-mark" placeholder="e.g 76" min="0" max="100">
+                </div>
+            </div>
+
+            <button class="submit-btn" id="submit-btn">Check Results</button>
+
+        </div>
+
+
+          <div class="result-area" id="result-area" style="display: none;">
+
+            <div class="result-text" id="result-text"></div>
+            <div class="result-grade" id="result-grade"></div>
+        </div>
+ 
+        <div class="list-section" id="list-section" style="display: none;">
+            <h2 class="list-title">Submitted Students</h2>
+            <ul class="student-list" id="student-list"></ul>
+        </div>
+    </div>
+
+
+
+
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
